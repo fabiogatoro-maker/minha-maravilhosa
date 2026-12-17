@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página não encontrada — Entrelaços</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root {
+      --wine: #4a1226;
+      --rose: #bd526b;
+      --blush: #f9e3e8;
+      --cream: #fff9f6;
+      --muted: #7d5b64;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+      --script: "Segoe Script", "Brush Script MT", "Snell Roundhand", cursive;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 2rem 1.25rem;
+      text-align: center;
+      color: var(--wine);
+      font-family: var(--sans);
+      background:
+        radial-gradient(600px 380px at 80% 5%, rgba(232, 169, 181, 0.4), transparent 65%),
+        radial-gradient(500px 300px at 10% 90%, rgba(200, 160, 106, 0.15), transparent 60%),
+        var(--cream);
+    }
+    .card { max-width: 560px; }
+    .card img { width: 46px; height: 46px; margin: 0 auto 1.2rem; display: block; }
+    .heart { font-size: 3.6rem; color: #d98a9b; line-height: 1; margin-bottom: 0.4rem; }
+    h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 0.8rem; }
+    p { color: var(--muted); line-height: 1.65; margin: 0 auto 1.6rem; max-width: 42ch; font-size: 0.98rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: linear-gradient(120deg, var(--rose), var(--wine));
+      color: #fff;
+      text-decoration: none;
+      padding: 0.85rem 1.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      box-shadow: 0 20px 36px -22px rgba(74, 18, 38, 0.6);
+    }
+    .btn:hover { filter: brightness(1.06); }
+    .small { margin-top: 2.4rem; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); opacity: 0.7; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFbnRyZWxhw6dvcyI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIxMCIgeTE9IjEwIiB4Mj0iNTQiIHkyPSI1NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZDQ3NzhhIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRhMTIyNiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMjUiIGN5PSIzNSIgcj0iMTYuNSIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjIuMyIvPgogIDxjaXJjbGUgY3g9IjM5IiBjeT0iMzUiIHI9IjE2LjUiIHN0cm9rZT0idXJsKCNnKSIgc3Ryb2tlLXdpZHRoPSIyLjMiIG9wYWNpdHk9Ii41Ii8+CiAgPHBhdGggZD0iTTMyIDQxLjRjLTUuOS00LjQtOS40LTcuNS05LjQtMTEuMSAwLTIuNSAyLTQuNCA0LjQtNC40IDIgMCAzLjcgMS4yIDUgMi45IDEuMy0xLjcgMy0yLjkgNS0yLjkgMi40IDAgNC40IDEuOSA0LjQgNC40IDAgMy42LTMuNSA2LjctOS40IDExLjFaIiBmaWxsPSJ1cmwoI2cpIi8+Cjwvc3ZnPgo=" alt="">
+    <div class="heart" aria-hidden="true">♡</div>
+    <h1>Essa página se perdeu no caminho.</h1>
+    <p>O endereço que você abriu não existe ou mudou de lugar. Mas o presente continua aqui do lado.</p>
+    <a class="btn" href="./">Voltar ao início</a>
+    <div class="small">Entrelaços · presentes que ficam</div>
+  </main>
+</body>
+</html>

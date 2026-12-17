@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experiências Entrelaços — 6 presentes interativos</title>
+  <meta name="description" content="Os seis modelos de presentes digitais da Entrelaços funcionando offline, com conteúdo de exemplo. Um arquivo HTML só.">
+  <meta name="theme-color" content="#fff9f6">
+  <link rel="icon" href="{{FAVICON}}" type="image/svg+xml">
+  <style>
+{{CSS}}
+  </style>
+</head>
+<body class="gift-page standalone">
+  <section class="sg-gallery" data-gallery>
+    <div class="sg-top">
+      <span class="brand"><img src="{{LOGO}}" alt=""><span>Entrela<em>ços</em></span></span>
+      <span class="badge">demo offline · sem servidor</span>
+    </div>
+
+    <div class="sg-head">
+      <span class="script">seis histórias, seis experiências</span>
+      <h1>Escolha um presente e sinta.</h1>
+      <p>Todos os modelos da Entrelaços funcionando aqui dentro, sem internet e sem instalar nada. É conteúdo de exemplo: as fotos são ilustrações geradas pela própria página.</p>
+    </div>
+
+    <div class="sg-grid">
+      <button class="sg-card" type="button" data-demo="nossa-historia">
+        <span class="sg-thumb sg-thumb-historia" aria-hidden="true"><span>♥</span></span>
+        <strong>Nossa História</strong>
+        <span class="sg-tagline">um álbum vivo do relacionamento</span>
+        <em>Abrir experiência →</em>
+      </button>
+      <button class="sg-card" type="button" data-demo="retrospectiva">
+        <span class="sg-thumb sg-thumb-retro" aria-hidden="true"><span>▶</span></span>
+        <strong>Retrospectiva do Amor</strong>
+        <span class="sg-tagline">um filme em formato de stories</span>
+        <em>Abrir experiência →</em>
+      </button>
+      <button class="sg-card" type="button" data-demo="carta">
+        <span class="sg-thumb sg-thumb-carta" aria-hidden="true"><span>✉</span></span>
+        <strong>Carta de Amor</strong>
+        <span class="sg-tagline">o envelope mais bonito da internet</span>
+        <em>Abrir experiência →</em>
+      </button>
+      <button class="sg-card" type="button" data-demo="nosso-tempo">
+        <span class="sg-thumb sg-thumb-tempo" aria-hidden="true"><span>∞</span></span>
+        <strong>Nosso Tempo</strong>
+        <span class="sg-tagline">cada segundo da história de vocês</span>
+        <em>Abrir experiência →</em>
+      </button>
+      <button class="sg-card" type="button" data-demo="caixa">
+        <span class="sg-thumb sg-thumb-caixa" aria-hidden="true"><span>❑</span></span>
+        <strong>Caixa de Memórias</strong>
+        <span class="sg-tagline">uma caixa que guarda surpresas</span>
+        <em>Abrir experiência →</em>
+      </button>
+      <button class="sg-card" type="button" data-demo="pedido">
+        <span class="sg-thumb sg-thumb-pedido" aria-hidden="true"><span>?</span></span>
+        <strong>Pedido Especial</strong>
+        <span class="sg-tagline">para perguntas que mudam tudo</span>
+        <em>Abrir experiência →</em>
+      </button>
+    </div>
+
+    <footer class="sg-footer">
+      <span>Conteúdo de demonstração · fotos ilustrativas geradas pela página</span>
+      <span>© <span data-year>2026</span> Entrelaços · presentes que ficam</span>
+    </footer>
+  </section>
+
+  <div class="gift" data-gift-root hidden>
+    <section class="gift-cover" data-cover hidden>
+      <div class="cover-bg" data-cover-bg aria-hidden="true"></div>
+      <div class="cover-veil" aria-hidden="true"></div>
+      <div class="cover-particles" data-particles aria-hidden="true"></div>
+      <span class="cover-corner cover-corner-a" aria-hidden="true"></span>
+      <span class="cover-corner cover-corner-b" aria-hidden="true"></span>
+      <div class="cover-frame">
+        <span class="cover-ornament" aria-hidden="true">♥</span>
+        <span class="cover-eyebrow">Um presente de <span data-cover-sender></span></span>
+        <h1 class="cover-title">Para <em data-cover-recipient></em></h1>
+        <p class="cover-gift-title" data-cover-title></p>
+        <p class="cover-message" data-cover-message></p>
+        <button class="open-button" data-open type="button">
+          <span>Abrir meu presente</span>
+          <span class="open-heart" aria-hidden="true">♥</span>
+        </button>
+        <span class="cover-hint">melhor com som · use fones</span>
+      </div>
+    </section>
+
+    <main class="gift-stage" data-stage hidden></main>
+
+    <div class="gift-controls" data-controls hidden>
+      <button class="gift-control" data-back type="button" aria-label="Voltar às experiências">←</button>
+      <button class="gift-control" data-music type="button" aria-label="Tocar música"><span class="music-note" aria-hidden="true">♪</span></button>
+    </div>
+
+    <div class="gift-demo-banner">Experiência de demonstração · Entrelaços</div>
+  </div>
+
+  <script>
+{{JS}}
+  </script>
+</body>
+</html>

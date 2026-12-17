@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — Entrelaços</title>
+  <meta name="description" content="Entre na sua conta Entrelaços e continue criando presentes digitais que ficam para sempre.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body class="auth-page">
+  <div class="auth-top">
+    <a class="brand" href="/" aria-label="Entrelaços — início"><img src="/assets/logo-mark.svg" alt=""><span>Entrela<em>ços</em></span></a>
+    <a class="auth-back" href="/">← Voltar ao site</a>
+  </div>
+
+  <main class="auth-shell">
+    <section class="auth-main">
+      <h1>Que bom te ver.</h1>
+      <p class="auth-sub">Entre para continuar criando presentes que ficam.</p>
+      <form data-auth-form="login">
+        <div class="form-error" role="alert"></div>
+        <div class="field">
+          <label for="login-email">E-mail</label>
+          <input class="input" id="login-email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+        </div>
+        <div class="field">
+          <label for="login-password">Senha</label>
+          <div class="password-field">
+            <input class="input" id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Sua senha" minlength="8" required>
+            <button class="toggle-password" type="button" data-target="login-password" aria-label="Mostrar senha">Mostrar</button>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Entrar</button>
+      </form>
+      <div class="auth-links">Ainda não tem conta? <a href="/criar-conta">Criar uma conta</a></div>
+    </section>
+
+    <aside class="auth-aside">
+      <div>
+        <span class="eyebrow">Um lugar para guardar</span>
+        <h2>Algumas histórias merecem mais do que uma mensagem.</h2>
+        <p>Entre para criar, guardar e compartilhar presentes digitais feitos à mão para quem você ama.</p>
+      </div>
+      <div class="auth-card-visual" aria-hidden="true">
+        <div class="acv-top"><span>nossa história</span><span class="acv-heart">♥</span></div>
+        <div class="acv-photo"></div>
+        <div class="acv-line"></div>
+        <div class="acv-line short"></div>
+        <div class="acv-caption">Para o meu amor</div>
+      </div>
+      <div class="aside-foot"><span class="dots"><i></i><i></i><i></i></span> feito com carinho, um link de cada vez</div>
+    </aside>
+  </main>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/js/shell.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

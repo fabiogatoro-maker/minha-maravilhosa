@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meu painel — Entrelaços</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Entrelaços — início"><img src="/assets/logo-mark.svg" alt=""><span>Entrela<em>ços</em></span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="/modelos">Modelos</a>
+        
+        <a href="/painel">Meu painel</a>
+      </nav>
+      <div class="header-actions">
+        <a class="link-plain" data-auth-link href="/entrar">Entrar</a>
+        <a class="btn btn-primary btn-sm" href="/criar">Criar meu presente</a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container dash">
+    <div class="dash-head">
+      <div>
+        <span class="eyebrow">Seu espaço</span>
+        <h1>Olá, <span data-user-name>você</span>.</h1>
+        <p>Seus presentes, suas histórias — todas guardadas aqui.</p>
+      </div>
+      <a class="btn btn-primary" href="/criar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Novo presente
+      </a>
+    </div>
+
+    <div class="dash-stats">
+      <div class="stat-card"><strong data-stat-gifts>0</strong><span>presentes criados</span></div>
+      <div class="stat-card"><strong data-stat-published>0</strong><span>publicados</span></div>
+      <div class="stat-card"><strong data-stat-views>0</strong><span>visualizações recebidas</span></div>
+    </div>
+
+    <section class="dash-section" aria-labelledby="gifts-title">
+      <div class="dash-section-head">
+        <h2 id="gifts-title">Meus presentes</h2>
+        <span class="muted" data-gifts-hint style="font-size:.82rem"></span>
+      </div>
+      <div class="dash-grid" data-gifts-list aria-live="polite">
+        <div class="gift-tile"><div class="skeleton" style="aspect-ratio:2.1"></div><div style="padding:1rem"><div class="skeleton" style="height:1.2rem;margin-bottom:.6rem"></div><div class="skeleton" style="height:.8rem;width:70%"></div></div></div>
+        <div class="gift-tile"><div class="skeleton" style="aspect-ratio:2.1"></div><div style="padding:1rem"><div class="skeleton" style="height:1.2rem;margin-bottom:.6rem"></div><div class="skeleton" style="height:.8rem;width:70%"></div></div></div>
+      </div>
+    </section>
+
+    <section class="dash-section" aria-labelledby="account-title">
+      <div class="account-box">
+        <div>
+          <h3 id="account-title">Sua conta</h3>
+          <p data-account-email>Carregando...</p>
+        </div>
+        <div class="account-actions">
+          <a class="btn btn-sm btn-ghost" href="/api/account/export" download>Exportar dados</a>
+          <button class="btn btn-sm btn-ghost" type="button" data-logout>Sair</button>
+          <button class="btn btn-sm btn-danger" type="button" data-delete-account>Excluir conta</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer-slim">
+    <span>© <span data-year>2026</span> Entrelaços</span>
+    <span><a href="/termos">Termos</a> · <a href="/privacidade">Privacidade</a> · <a href="/contato">Contato</a></span>
+  </footer>
+
+  <!-- Modal QR Code -->
+  <div class="modal" data-qr-modal role="dialog" aria-modal="true" aria-labelledby="qr-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button>
+      <h2 id="qr-title" style="font-size:1.5rem;text-align:center">QR Code do presente</h2>
+      <p class="muted" style="text-align:center;font-size:.85rem">Imprima, cole em um cartão ou envie junto com outra lembrança.</p>
+      <canvas class="qr-canvas" data-qr-canvas width="320" height="320"></canvas>
+      <div class="qr-url" data-qr-url></div>
+      <div class="modal-actions">
+        <button class="btn btn-sm btn-primary" type="button" data-qr-download>Baixar PNG</button>
+        <button class="btn btn-sm btn-ghost" type="button" data-qr-copy>Copiar link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal exclusão de presente -->
+  <div class="modal" data-delete-modal role="dialog" aria-modal="true" aria-labelledby="delete-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button>
+      <h2 id="delete-title" style="font-size:1.5rem">Excluir este presente?</h2>
+      <p class="muted">Essa ação é definitiva: o link deixa de funcionar e todas as fotos, vídeos e áudios enviados serão apagados. Não dá para desfazer.</p>
+      <p><strong data-delete-name></strong></p>
+      <div class="modal-actions">
+        <button class="btn btn-danger" type="button" data-confirm-delete>Sim, excluir</button>
+        <button class="btn btn-ghost" type="button" data-close-modal>Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal exclusão de conta -->
+  <div class="modal" data-account-modal role="dialog" aria-modal="true" aria-labelledby="delete-account-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button>
+      <h2 id="delete-account-title" style="font-size:1.5rem">Excluir sua conta?</h2>
+      <p class="muted">Todos os presentes, fotos, vídeos e áudios serão apagados permanentemente. Não dá para desfazer.</p>
+      <form data-account-form>
+        <div class="form-error" role="alert"></div>
+        <div class="field">
+          <label for="account-password">Confirme sua senha para continuar</label>
+          <input class="input" id="account-password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-danger" type="submit">Excluir minha conta</button>
+          <button class="btn btn-ghost" type="button" data-close-modal>Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/js/shell.js"></script>
+  <script type="module" src="/js/painel.js"></script>
+</body>
+</html>

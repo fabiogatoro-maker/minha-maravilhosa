@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar presente — Entrelaços</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/editor.css">
+</head>
+<body class="editor-page">
+  <header class="editor-topbar">
+    <a class="brand" href="/" aria-label="Entrelaços — início"><img src="/assets/logo-mark.svg" alt=""><span>Entrela<em>ços</em></span></a>
+    <div class="editor-top-actions">
+      <span class="save-state" data-save-state>Carregando...</span>
+      <a class="btn btn-sm btn-ghost" data-preview-link href="#" target="_blank" rel="noopener">Prévia</a>
+      <a class="btn btn-sm btn-ghost" href="/painel">Meu painel</a>
+    </div>
+  </header>
+
+  <main class="editor-shell">
+    <aside class="editor-steps" aria-label="Etapas do editor">
+      <ol data-step-tabs>
+        <li><button class="step-tab is-active" type="button" data-step-tab="1"><span class="num">01</span><span class="label">Modelo</span></button></li>
+        <li><button class="step-tab" type="button" data-step-tab="2"><span class="num">02</span><span class="label">Nomes &amp; datas</span></button></li>
+        <li><button class="step-tab" type="button" data-step-tab="3"><span class="num">03</span><span class="label">Fotos &amp; vídeos</span></button></li>
+        <li><button class="step-tab" type="button" data-step-tab="4"><span class="num">04</span><span class="label">Histórias &amp; textos</span></button></li>
+        <li><button class="step-tab" type="button" data-step-tab="5"><span class="num">05</span><span class="label">Estilo &amp; música</span></button></li>
+        <li><button class="step-tab" type="button" data-step-tab="6"><span class="num">06</span><span class="label">Prévia &amp; entrega</span></button></li>
+      </ol>
+      <div class="editor-tip"><strong>Salvo automaticamente.</strong> Pode voltar a qualquer etapa: nada do que você escreveu se perde.</div>
+    </aside>
+
+    <section class="editor-main">
+      <div class="editor-loading" data-loading>
+        <div class="skeleton" style="height:1.8rem;width:45%;margin-bottom:1rem"></div>
+        <div class="skeleton" style="height:.9rem;width:70%;margin-bottom:2rem"></div>
+        <div class="skeleton" style="height:8rem;margin-bottom:.8rem"></div>
+        <div class="skeleton" style="height:8rem"></div>
+      </div>
+
+      <div data-editor hidden>
+        <!-- ETAPA 1 -->
+        <section class="step-panel is-active" data-panel="1">
+          <div class="step-head">
+            <span class="eyebrow">Etapa 1</span>
+            <h2>Qual modelo combina com vocês?</h2>
+            <p>Escolha o ponto de partida. Você pode trocar depois sem perder o que já preencheu.</p>
+          </div>
+          <div class="template-picker" data-template-picker></div>
+        </section>
+
+        <!-- ETAPA 2 -->
+        <section class="step-panel" data-panel="2">
+          <div class="step-head">
+            <span class="eyebrow">Etapa 2</span>
+            <h2>Quem está por trás desse presente?</h2>
+            <p>Nomes, datas e a primeira mensagem que a pessoa vai ver.</p>
+          </div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="f-sender">Seu nome</label>
+              <input class="input" id="f-sender" data-field="senderName" maxlength="80" placeholder="Ex.: Ana" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="f-recipient">Nome de quem recebe</label>
+              <input class="input" id="f-recipient" data-field="recipientName" maxlength="80" placeholder="Ex.: Bia">
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-title">Título do presente <span class="hint">(opcional)</span></label>
+            <input class="input" id="f-title" data-field="title" maxlength="120" placeholder="Ex.: Nossa história em pedacinhos">
+          </div>
+          <div class="field">
+            <label for="f-date">Quando começou a história de vocês? <span class="hint">(opcional)</span></label>
+            <input class="input" id="f-date" data-field="relationshipStart" type="date">
+            <span class="hint" data-counter-preview>Usamos essa data no contador do presente.</span>
+          </div>
+          <div class="field">
+            <label for="f-opening">Mensagem de abertura</label>
+            <textarea class="textarea" id="f-opening" data-field="openingMessage" maxlength="500" rows="3" placeholder="É a primeira frase que ela vai ler. Escreva como se estivesse olhando nos olhos."></textarea>
+            <span class="char-count" data-count-for="openingMessage">0 / 500</span>
+          </div>
+        </section>
+
+        <!-- ETAPA 3 -->
+        <section class="step-panel" data-panel="3">
+          <div class="step-head">
+            <span class="eyebrow">Etapa 3</span>
+            <h2>Fotos e vídeos de vocês</h2>
+            <p>Envie as imagens que contam a história. A primeira foto pode ser a capa do presente.</p>
+          </div>
+          <div class="inline-note">
+            <span aria-hidden="true">♥</span>
+            <span><strong>Formatos aceitos:</strong> JPG, PNG, WEBP, GIF (até 10 MB) e MP4/WEBM (até 60 MB). Cada presente pode ter até 80 mídias.</span>
+          </div>
+          <label class="dropzone" data-dropzone>
+            <input type="file" accept="image/*,video/*" multiple data-media-input>
+            <strong>Clique para escolher fotos e vídeos</strong>
+            <span>ou arraste os arquivos aqui</span>
+          </label>
+          <div class="upload-list" data-upload-list></div>
+          <div class="media-grid" data-media-grid></div>
+          <p class="empty-mini" data-media-empty>Nenhuma mídia enviada ainda. Comece com a foto favorita de vocês.</p>
+        </section>
+
+        <!-- ETAPA 4 -->
+        <section class="step-panel" data-panel="4">
+          <div class="step-head">
+            <span class="eyebrow">Etapa 4</span>
+            <h2>As palavras que ficam</h2>
+            <p data-step4-subtitle>Conte os momentos, escreva a carta, esconda surpresas.</p>
+          </div>
+          <div data-step4></div>
+          <div class="field" style="margin-top:1.5rem">
+            <label for="f-closing">Mensagem de encerramento <span class="hint">(opcional)</span></label>
+            <textarea class="textarea" id="f-closing" data-content="closing" maxlength="2000" rows="3" placeholder="Ex.: Com todo o meu amor, para sempre. Ana."></textarea>
+          </div>
+        </section>
+
+        <!-- ETAPA 5 -->
+        <section class="step-panel" data-panel="5">
+          <div class="step-head">
+            <span class="eyebrow">Etapa 5</span>
+            <h2>O clima do presente</h2>
+            <p>Cores, música e intensidade das animações. Tudo pode ser ouvido antes de publicar.</p>
+          </div>
+          <h3 class="step-subhead">Tema de cores</h3>
+          <div class="theme-grid" data-theme-grid>
+            <label class="theme-option" data-theme-option="rosa">
+              <input type="radio" name="theme" value="rosa">
+              <span class="theme-swatch" style="background:linear-gradient(135deg,#fff5f7,#e8a9b5 55%,#b84a63)"></span>
+              Rosa clássico
+            </label>
+            <label class="theme-option" data-theme-option="vinho">
+              <input type="radio" name="theme" value="vinho">
+              <span class="theme-swatch" style="background:linear-gradient(135deg,#3a1020,#6b1d33 60%,#d0948b)"></span>
+              Vinho &amp; ouro
+            </label>
+            <label class="theme-option" data-theme-option="noite">
+              <input type="radio" name="theme" value="noite">
+              <span class="theme-swatch" style="background:linear-gradient(135deg,#0e0b1e,#3b2a5e 60%,#c9a6e8)"></span>
+              Noite estrelada
+            </label>
+            <label class="theme-option" data-theme-option="jardim">
+              <input type="radio" name="theme" value="jardim">
+              <span class="theme-swatch" style="background:linear-gradient(135deg,#f4f7f0,#7d9179 60%,#b9788a)"></span>
+              Jardim secreto
+            </label>
+          </div>
+
+          <h3 class="step-subhead">Música de fundo</h3>
+          <div class="melody-list" data-melody-list></div>
+          <div class="field" style="margin-top:1rem">
+            <label class="dropzone" data-audio-dropzone>
+              <input type="file" accept="audio/*" data-audio-input>
+              <strong>Ou envie uma música sua</strong>
+              <span>MP3, WAV, OGG ou M4A (até 20 MB)</span>
+            </label>
+            <div class="upload-list" data-audio-list></div>
+          </div>
+
+          <h3 class="step-subhead">Intensidade das animações</h3>
+          <div class="melody-list">
+            <label class="melody-option" data-animation-option="suave">
+              <input type="radio" name="animation" value="suave">
+              <span class="melody-name">Suave <span class="melody-desc">corações delicados, transições leves</span></span>
+            </label>
+            <label class="melody-option" data-animation-option="romantica">
+              <input type="radio" name="animation" value="romantica">
+              <span class="melody-name">Romântica <span class="melody-desc">pétalas e brilhos no ar</span></span>
+            </label>
+            <label class="melody-option" data-animation-option="intensa">
+              <input type="radio" name="animation" value="intensa">
+              <span class="melody-name">Intensa <span class="melody-desc">celebração, confete e corações</span></span>
+            </label>
+          </div>
+        </section>
+
+        <!-- ETAPA 6 -->
+        <section class="step-panel" data-panel="6">
+          <div class="step-head">
+            <span class="eyebrow">Etapa 6</span>
+            <h2>Quase lá. Vamos entregar?</h2>
+            <p>Revise, ajuste a privacidade e gere o link exclusivo do seu presente.</p>
+          </div>
+          <div data-summary></div>
+          <div class="inline-note">
+            <span aria-hidden="true">♥</span>
+            <span><strong>Publicação gratuita e permanente.</strong> Todos os recursos estão inclusos: até 80 mídias, link sem prazo de validade, QR Code, senha opcional e modo privado.</span>
+          </div>
+          <div class="step-subhead">Privacidade</div>
+          <div class="field">
+            <label for="f-password">Senha do presente <span class="hint">(opcional)</span></label>
+            <input class="input" id="f-password" data-password type="password" maxlength="100" autocomplete="new-password" placeholder="Deixe em branco para abrir só com o link">
+            <span class="hint">Quem receber o link precisará digitar essa senha. Combine com a pessoa por outro canal.</span>
+          </div>
+          <label class="checkbox" style="margin-bottom:1.2rem">
+            <input type="checkbox" data-private>
+            <span>Presente privado: só eu consigo abrir, mesmo com o link. Ideal enquanto ainda estou preparando.</span>
+          </label>
+          <button class="btn btn-primary btn-lg btn-block" type="button" data-publish>Publicar meu presente</button>
+          <p class="hint" style="text-align:center;margin-top:.6rem" data-publish-hint></p>
+          <div data-publish-success></div>
+        </section>
+      </div>
+    </section>
+
+    <aside class="editor-preview" aria-label="Prévia do presente">
+      <div class="preview-label"><span>Sua prévia</span><a data-preview-link-side href="#" target="_blank" rel="noopener">abrir completa ↗</a></div>
+      <div class="preview-phone">
+        <div class="preview-notch"></div>
+        <div class="preview-screen theme-rosa" data-preview-screen>
+          <div class="preview-cover" data-preview-cover><span class="preview-cover-heart">♥</span><span class="preview-media-count" data-preview-media-count></span></div>
+          <div class="preview-template" data-preview-template>Nossa História</div>
+          <div class="preview-name" data-preview-title>Para alguém especial</div>
+          <div class="preview-for" data-preview-for>de você, com amor</div>
+          <div class="preview-message" data-preview-message>É a primeira frase que ela vai ler. Escreva como se estivesse olhando nos olhos.</div>
+          <div class="preview-counter">
+            <strong data-preview-counter>0</strong>
+            <span>dias juntos</span>
+          </div>
+        </div>
+      </div>
+      <div class="preview-stats"><span data-preview-status>Rascunho</span><span>Entrelaços</span></div>
+    </aside>
+  </main>
+
+  <footer class="editor-footer">
+    <button class="btn btn-ghost" type="button" data-prev>← Voltar</button>
+    <span class="step-indicator" data-step-indicator>Etapa 1 de 6</span>
+    <button class="btn btn-primary" type="button" data-next>Continuar →</button>
+  </footer>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/js/editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar conta — Entrelaços</title>
+  <meta name="description" content="Crie sua conta Entrelaços e comece a montar presentes digitais personalizados.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body class="auth-page">
+  <div class="auth-top">
+    <a class="brand" href="/" aria-label="Entrelaços — início"><img src="/assets/logo-mark.svg" alt=""><span>Entrela<em>ços</em></span></a>
+    <a class="auth-back" href="/">← Voltar ao site</a>
+  </div>
+
+  <main class="auth-shell">
+    <section class="auth-main">
+      <h1>Comece uma história.</h1>
+      <p class="auth-sub">Crie sua conta para montar presentes que ficam.</p>
+      <form data-auth-form="register">
+        <div class="form-error" role="alert"></div>
+        <div class="field">
+          <label for="reg-name">Seu nome</label>
+          <input class="input" id="reg-name" name="name" type="text" autocomplete="name" placeholder="Como podemos te chamar?" maxlength="80" required>
+        </div>
+        <div class="field">
+          <label for="reg-email">E-mail</label>
+          <input class="input" id="reg-email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+        </div>
+        <div class="field">
+          <label for="reg-password">Senha</label>
+          <div class="password-field">
+            <input class="input" id="reg-password" name="password" type="password" autocomplete="new-password" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+            <button class="toggle-password" type="button" data-target="reg-password" aria-label="Mostrar senha">Mostrar</button>
+          </div>
+          <span class="hint">Use pelo menos 8 caracteres. Uma frase longa é mais segura.</span>
+        </div>
+        <div class="field">
+          <label for="reg-confirm">Confirme a senha</label>
+          <input class="input" id="reg-confirm" name="confirm" type="password" autocomplete="new-password" placeholder="Repita a senha" minlength="8" required>
+        </div>
+        <label class="checkbox auth-terms">
+          <input type="checkbox" name="acceptTerms" required>
+          <span>Li e aceito os <a href="/termos" target="_blank" rel="noopener">Termos de Uso</a> e a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>, e entendo como meus dados serão tratados (LGPD).</span>
+        </label>
+        <label class="checkbox auth-terms">
+          <input type="checkbox" name="marketing">
+          <span>Quero receber novidades e ideias de presentes por e-mail. (Opcional)</span>
+        </label>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Criar minha conta</button>
+      </form>
+      <div class="auth-links">Já tem conta? <a href="/entrar">Entrar</a></div>
+    </section>
+
+    <aside class="auth-aside">
+      <div>
+        <span class="eyebrow">Do sentimento ao presente</span>
+        <h2>O que você sente merece mais do que um “te amo” digitado.</h2>
+        <p>Fotos, músicas, datas, cartas e surpresas: tudo em um link só de vocês.</p>
+      </div>
+      <div class="auth-card-visual" aria-hidden="true">
+        <div class="acv-top"><span>nosso tempo</span><span class="acv-heart">♥</span></div>
+        <div class="acv-photo"></div>
+        <div class="acv-line"></div>
+        <div class="acv-line short"></div>
+        <div class="acv-caption">cada segundo conta</div>
+      </div>
+      <div class="aside-foot"><span class="dots"><i></i><i></i><i></i></span> seus dados protegidos, seus presentes só seus</div>
+    </aside>
+  </main>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/js/shell.js"></script>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

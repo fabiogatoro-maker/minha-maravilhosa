@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Um presente para você · Entrelaços</title>
+  <meta name="description" content="Um presente digital feito com carinho: fotos, música, memórias e surpresas.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fff5f7">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/gift.css">
+</head>
+<body class="gift-page">
+  <div class="gift theme-rosa anim-suave" data-gift-root>
+    <div class="gift-loading" data-gift-loading>
+      <span class="loading-heart" aria-hidden="true">♥</span>
+      <p>Preparando algo especial…</p>
+    </div>
+
+    <section class="gift-error" data-gift-error hidden>
+      <span class="ge-heart" aria-hidden="true">♡</span>
+      <h1 data-error-title>Não encontramos esse presente.</h1>
+      <p data-error-message>Confira o link e tente novamente.</p>
+      <div class="ge-actions">
+        <a class="btn btn-primary" href="/">Ir para o início</a>
+        <a class="btn btn-ghost" href="/modelos">Ver modelos</a>
+      </div>
+    </section>
+
+    <section class="gift-lock" data-gift-lock hidden>
+      <form class="lock-card" data-lock-form>
+        <span class="lock-seal" aria-hidden="true">♥</span>
+        <h1 data-lock-title>Um presente para você</h1>
+        <p class="lock-sender" data-lock-sender></p>
+        <p class="lock-sub">Este presente é só seu. Digite a senha combinada para abrir.</p>
+        <div class="form-error" role="alert"></div>
+        <div class="field">
+          <label class="sr-only" for="lock-password">Senha do presente</label>
+          <input class="input" id="lock-password" name="password" type="password" placeholder="Senha do presente" autocomplete="off" required>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Abrir presente</button>
+      </form>
+    </section>
+
+    <section class="gift-cover" data-gift-cover hidden>
+      <div class="cover-bg" data-cover-bg aria-hidden="true"></div>
+      <div class="cover-veil" aria-hidden="true"></div>
+      <div class="cover-particles" data-particles aria-hidden="true"></div>
+      <span class="cover-corner cover-corner-a" aria-hidden="true"></span>
+      <span class="cover-corner cover-corner-b" aria-hidden="true"></span>
+      <div class="cover-frame">
+        <span class="cover-ornament" aria-hidden="true">♥</span>
+        <span class="cover-eyebrow">Um presente de <span data-cover-sender>alguém que te ama</span></span>
+        <h1 class="cover-title">Para <em data-cover-recipient>você</em></h1>
+        <p class="cover-gift-title" data-cover-title></p>
+        <p class="cover-message" data-cover-message></p>
+        <button class="open-button" data-open-gift type="button">
+          <span>Abrir meu presente</span>
+          <span class="open-heart" aria-hidden="true">♥</span>
+        </button>
+        <span class="cover-hint">melhor com som · use fones</span>
+      </div>
+    </section>
+
+    <main class="gift-stage" data-gift-stage hidden></main>
+
+    <div class="gift-controls" data-gift-controls hidden>
+      <button class="gift-control" data-music-toggle type="button" aria-label="Tocar música">
+        <span class="music-note" aria-hidden="true">♪</span>
+      </button>
+      <button class="gift-control" data-share-gift type="button" aria-label="Compartilhar presente">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="18" cy="5" r="2.6" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="12" r="2.6" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="19" r="2.6" stroke="currentColor" stroke-width="1.6"/><path d="m8.3 10.8 7.4-4.2M8.3 13.2l7.4 4.2" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+    </div>
+
+    <div class="gift-demo-banner" data-demo-banner hidden></div>
+  </div>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="/js/gift.js"></script>
+</body>
+</html>
